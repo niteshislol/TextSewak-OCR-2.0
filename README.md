@@ -1,0 +1,1 @@
+# TextSewak-OCR-2.0
